@@ -1,0 +1,294 @@
+<!doctype html> 
+<h1>Polkadot November Wrap </h1>
+<hr>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Polkadot Monthly Summary — November 2026</title>
+</head>
+<body>
+  <section>
+    <h2>Executive Overview</h2>
+    <p>
+      November was a strategy-heavy month for Polkadot, marked by decisive governance movement, a sharpened product direction, and continued technical work around JAM, Polkadot Hub, XCM, staking, and developer tooling. The most important event was the approval of the DOTDAO Strategy Mandate with roughly 97% support, positioning Polkadot toward a privacy-focused, user-facing product platform anchored by dotStables and dotUSD. In parallel, the network continued validator-set reductions, SDK releases, XCM migration planning, and adoption work across wallets, ETFs, staking products, developer demos, and mobile apps.
+    </p>
+    <p>
+      The month also surfaced operational and security lessons: an Asset Hub XCM incident caused an estimated $1.381M Treasury loss without user funds being lost, XCM v3 deprecation raised trapped-asset concerns, and a forum review warned that older Fearless Wallet extension versions may still contain malicious switchable code. Overall, the month showed Polkadot moving from infrastructure-first narratives toward application, privacy, liquidity, and user experience priorities while still investing heavily in core protocol reliability.
+    </p>
+  </section>
+
+  <section>
+    <h2>Governance and Strategy</h2>
+
+    <h3>DOTDAO Strategy Mandate Approved</h3>
+    <p>
+      The central governance development was Referendum 1954, the DOT DAO Strategy Mandate wish-for-change, which moved through the first third of the month with overwhelming support and was later reported as approved with approximately 97% of votes. The mandate reframed Polkadot’s strategic direction toward user-facing applications, privacy-focused products, and dotStables, starting with dotUSD.
+    </p>
+    <ul>
+      <li>Support rose from 93.86% Aye early in the month to about 97.25% near decision.</li>
+      <li>PCF framed the outcome as the community choosing user-facing applications after a decade of infrastructure development.</li>
+      <li>The decision became a narrative anchor for the second half of the month, connecting privacy, stable assets, applications, and brand strategy.</li>
+    </ul>
+
+    <h3>Brand Ownership and DAO Maturation</h3>
+    <p>
+      Following the mandate, a proposal asked Web3 Foundation to transfer Polkadot trademarks to the Polkadot DAO, with PCF as the legal holder. This signaled a broader governance trend: moving strategic control, brand stewardship, and product direction closer to the DAO.
+    </p>
+
+    <h3>Validator-Set Reduction and Rewards</h3>
+    <p>
+      Validator economics and set-size reduction remained an active governance and technical theme. Discussions covered Kusama validator-set reductions, Polkadot reward recalibration, and the staged active validator reduction on Polkadot.
+    </p>
+    <ul>
+      <li>Reports analyzed Kusama set reductions using decentralization and coretime metrics, noting that assigned-but-idle core surplus had tightened to roughly 10–20%.</li>
+      <li>A design proposal tied to Referendum 1966 discussed reducing active validators from 600 to 500, with later targets of 400 and 320, while recalibrating validator reward share.</li>
+      <li>Referendum 1972 was reported as nearing approval to complete Polkadot’s active validator-set reduction from 400 to 320, after earlier 600→500 and 500→400 cuts.</li>
+      <li>Stakers were repeatedly reminded to review nominations ahead of the final reduction to avoid reward disruption.</li>
+    </ul>
+
+    <h3>Later-Month Referenda</h3>
+    <p>
+      Several smaller or more controversial governance items appeared after the main strategy vote.
+    </p>
+    <ul>
+      <li><strong>Referendum 1971</strong> requested roughly $2,998 USDt for a Padel-Jam side event at Thailand Blockchain Week, but showed very low Aye support as it approached decision.</li>
+      <li><strong>Referendum 1963</strong> requested about 190,000 USDT/USDt for Decidimos as a payout rail for Potosí lithium revenue on Polkadot Hub. It was repeatedly flagged with “Please vote NAY” and remained at 0.00% Aye near the end of the month.</li>
+      <li>A Kusama Hub pre-proposal sought US$45,000 in KSM to deploy Hyperlane and create community-run KSM routes to Ethereum, BNB Chain, and Solana.</li>
+      <li>Forum discussion also explored collaborative decision deposits on Kusama, though reviewers warned the mechanism was experimental and carried contract/referenda risk.</li>
+    </ul>
+
+    <h3>Governance Architecture Research</h3>
+    <p>
+      Coral22 published governance-stack proposals around “Stack Together,” including proof-of-personhood, Multi-JAM Federation, liquid democracy, quadratic and conviction voting, futarchy, ZK reputation weighting, and proof-of-measurement concepts. The work emphasized real-world validators, credential chips, and identity primitives as prerequisites for one-human-one-base-vote designs.
+    </p>
+  </section>
+
+  <section>
+    <h2>Technical Development and Protocol Work</h2>
+
+    <h3>XCM Incident, XCM v3 Removal, and Asset Traps</h3>
+    <p>
+      XCM was one of the month’s most important technical themes. A review of the 24–26 October Asset Hub XCM incident found that recorded dotUSD issuance fell while balances stayed constant, distorting DOT/dotUSD pricing and causing an estimated $1.381M Treasury loss. No user funds were reported lost, and Runtime 2.5.2 corrected supply.
+    </p>
+    <p>
+      Separately, XCM v3 removal was scheduled for the stable2612 line, creating migration urgency for chains and apps still relying on v3. Later discussion warned that dropping v3 could make roughly 937 DOT in unclaimed relay-chain and Asset Hub asset traps unreachable, while a runtime migration could recover an additional 238 DOT from v2-era traps.
+    </p>
+
+    <h3>Polkadot SDK Release Cadence</h3>
+    <p>
+      The SDK saw continuous release activity throughout the month, including stable patches and a larger testing-only pre-release.
+    </p>
+    <ul>
+      <li><strong>polkadot-stable2606-4</strong> and <strong>stable2606-5</strong> shipped patch updates covering Snowbridge, XCM, Revive, staking, assets, coretime, and pallet-revive behavior.</li>
+      <li><strong>polkadot-stable2609-1</strong> and <strong>stable2609-2</strong> added fixes across Snowbridge, XCM asset conversion, Revive ETH RPC, balances/PSM, validation, and other areas.</li>
+      <li><strong>polkadot-stable2611</strong>, corresponding to future <code>polkadot-v1.26.0</code>, arrived first as a testing-only pre-release and later as the next stable line, with 87 Rust SemVer-breaking changes.</li>
+      <li>The stable2611 line included referendum deposit slashing, collective proposal hash changes, child-bounty changes, pallet-revive EIP-7702 support, HRMP/speculative messaging work, statement-store DHT routing, relay-chain validators as system-chain collators, coretime broker updates, and <code>litep2p</code> 0.16.0.</li>
+    </ul>
+
+    <h3>Transaction Safety and Expiry Windows</h3>
+    <p>
+      Polkadot SDK added support for transaction expiry windows, allowing signed transactions to include a validity window. This reduces risk from stuck, leaked, or forgotten signed transactions being submitted later. The feature was highlighted multiple times as a practical safety improvement for applications and wallets.
+    </p>
+
+    <h3>JAM and Scaling Research</h3>
+    <p>
+      JAM remained a major technical narrative. Parity framed JAM as a way to scale applications across hundreds of parallel cores over one shared state, avoiding messaging, bridge, and fee-juggling complexity when applications are split across chains.
+    </p>
+    <ul>
+      <li><strong>jam-lean</strong>, a Lean 4 executable model of the JAM Gray Paper v0.8.0, began running beside JAM nodes in conformance fuzzing, adding equation-level checks beyond implementation-to-implementation state-root comparison.</li>
+      <li>Parity described JAM as making cross-chain message outcomes visible, with services doing heavy work in parallel before results enter shared state.</li>
+      <li>Elastic scaling was discussed in relation to block-count-based deadlines, where faster block production can make parachain deadlines arrive earlier; Polkadot SDK handles this for pallets such as vesting.</li>
+    </ul>
+
+    <h3>Polkadot Hub Smart Contract Paths</h3>
+    <p>
+      Polkadot Hub’s developer surface expanded with two production-ready Solidity paths:
+    </p>
+    <ul>
+      <li>EVM via REVM for existing contracts.</li>
+      <li>PVM via <code>resolc</code> for PolkaVM.</li>
+    </ul>
+    <p>
+      Both use familiar Ethereum RPC and account flows. Later updates emphasized that standard Ethereum tooling such as Hardhat, Foundry, and Remix can deploy directly through Polkadot Hub’s standard Ethereum RPC endpoint without extra plugins.
+    </p>
+
+    <h3>Local Testing and Developer Tooling</h3>
+    <p>
+      Developer tooling improved across several areas. Polkadot Devs recommended testing contracts against a local Polkadot Hub node using the Ethereum RPC adapter and Hardhat. Chopsticks, built by Acala Network, was highlighted for forking Polkadot Hub live state locally so developers can test against real balances, liquidity, and contract behavior before deployment.
+    </p>
+
+    <h3>Security Reviews and Wallet Risks</h3>
+    <p>
+      A forum security review warned that Fearless Wallet extension versions 3.0.3–3.0.5 may still contain switchable code that sent secrets to an attacker server from February 2025. The review traced the insertion to PR #1022 and underscored the need for stricter review and supply-chain checks.
+    </p>
+    <p>
+      Separately, Parity continued promoting security-oriented architecture through Product SDK and smoldot. Product SDK was positioned as a host-based abstraction for wallet connection, signing, chain access, and hosting. smoldot was highlighted as an in-app light client that verifies network data directly and reduces dependency on hosted RPC endpoints.
+    </p>
+  </section>
+
+  <section>
+    <h2>Product, Application, and User Experience Trends</h2>
+
+    <h3>Shift Toward User-Facing Applications</h3>
+    <p>
+      A clear monthly trend was the repositioning of Polkadot around applications rather than infrastructure alone. The approved DOTDAO mandate, Polkadot’s own messaging, Web3 Summit demos, and Devnet app discussions all pointed toward user-facing products, privacy, stable assets, and simpler onboarding.
+    </p>
+
+    <h3>dotUSD and dotStables</h3>
+    <p>
+      dotUSD became an important strategic anchor. Nova Wallet reported that dotUSD had been live for six weeks, outlining Phase 1 functionality, planned Phase 2 features, and peg design. The DOTDAO strategy also connected the broader privacy-focused platform vision to dotStables, beginning with dotUSD.
+    </p>
+
+    <h3>Polkadot Product Devnet and App Activity</h3>
+    <p>
+      Early in the month, the Polkadot Products Devnet on testnet system chains reported meaningful usage: 476 <code>.dot</code> names, 388 apps, 141 publishers, 988 user registrations, and six community parachains. Web3 Summit activity also showed attendees using temporary networks for coffee purchases, app exploration, and smart-contract deployment, abstracting most users away from chain-level complexity.
+    </p>
+    <p>
+      Parity later reported that 190 Web3summit attendees built dapps during a two-day build activity, claimed 272 <code>.dot</code> domains, and forked 49 apps from each other.
+    </p>
+
+    <h3>Mobile and Wallet Adoption</h3>
+    <p>
+      Wallet and mobile adoption remained active at month-end. Talisman Mobile 1.0 launched on iOS and Android with Polkadot support inside a multi-chain wallet experience alongside Ethereum, Solana, Base, Bittensor, and others. Cross-chain swaps and Ledger support were also noted.
+    </p>
+    <p>
+      Tangem’s Polkadot support was showcased at dotAssemble, including seedless hardware wallet setup, 6M+ wallets sold, and security patents. Flop Labs opened testnet onboarding, allowing users to claim test FLOP tokens after setting up supported Polkadot wallets such as SubWallet, with Talisman noted as potentially compatible.
+    </p>
+
+    <h3>App Ideas and Authentication</h3>
+    <p>
+      Community discussion around the Devnet Polkadot App focused on utility, trust, activation, retention, recovery, on/off-ramps, group tools, and “Sign in with Polkadot.” Demos showed standard websites gaining Polkadot-enabled sign-in and one-scan authentication without moving the websites on-chain. A separate Devnet demo showed wallet-free encrypted file storage and recovery using decentralized storage and local encryption.
+    </p>
+  </section>
+
+  <section>
+    <h2>Ecosystem Growth, Finance, and Market Access</h2>
+
+    <h3>Staking Access Expands</h3>
+    <p>
+      DOT staking access broadened significantly through retail, institutional, and exchange-traded channels.
+    </p>
+    <ul>
+      <li>Revolut was highlighted for offering in-app DOT staking, reportedly passing through 100% of on-chain staking rewards received by Revolut to users.</li>
+      <li>21Shares’ Nasdaq-listed Polkadot Staking ETF was reported to hold over 10M DOT, with BNY serving as administrator and cash custodian and staking via Coinbase and Figment.</li>
+      <li>The REX-Osprey DOT + Staking ETF registration was expected to become effective on November 20, offering U.S. buyers ETF exposure to DOT with staking built in.</li>
+      <li>DOT staking participation remained high, with reports of 903.4M DOT staked, representing 52.72% of supply, alongside roughly 28k direct nominators and 22.9k nomination-pool members.</li>
+    </ul>
+
+    <h3>Liquidity and Trading Venues</h3>
+    <p>
+      DOT/BNB trading went live on DEXRise, adding another venue for DOT liquidity through a BNB-denominated pair. A discussion also asked whether Open USD could be brought to Polkadot Hub natively or through Snowbridge, reflecting ongoing interest in stablecoin liquidity.
+    </p>
+
+    <h3>ETFs and Institutional Infrastructure</h3>
+    <p>
+      Institutional access became a recurring theme through ETF and custody updates. The presence of BNY, Coinbase, Figment, 21Shares, and REX-Osprey in DOT staking-related products suggested that regulated financial infrastructure around DOT is expanding alongside retail access through Revolut and other channels.
+    </p>
+
+    <h3>Partner and Community Ecosystem</h3>
+    <p>
+      Multiple ecosystem updates showed continued activity across infrastructure, community, and application layers:
+    </p>
+    <ul>
+      <li>Aventus reaffirmed its commitment to building on Polkadot.</li>
+      <li>Sensors.social, an environmental data network on Robonomics, expanded across the EU with signed sensor readings batched to IPFS and hashes written to a Polkadot parachain.</li>
+      <li>libp2p’s Mumbai Expedition recap included Polkadot Assemble as a collaboration stop for tooling, infrastructure, resilient networking, privacy, and open-source protocol work.</li>
+      <li>Polkadot México reported results from Referendum 1952’s UANL bootcamp/hackathon, including 22 builders in six teams and five live <code>.dot</code> apps.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Privacy, AI, and Developer Productivity</h2>
+
+    <h3>Privacy as a Strategic Theme</h3>
+    <p>
+      Privacy became a stronger narrative after the DOTDAO mandate and Web3 Foundation’s privacy-focused paper. The paper mapped an ordinary workday’s data trail, identifying 68 organizations and approximately 271 data-processing events for one model adult. It reported that 76% of studied organizations described profiling and 71% shared data with commercial partners.
+    </p>
+    <p>
+      This complemented the month’s strategy shift toward a privacy-focused product platform and the launch of Polkadot’s new website.
+    </p>
+
+    <h3>AI Verification and Developer Workflows</h3>
+    <p>
+      Parity reported a month-long AI verification trial in which 25 engineers ran 12.9 billion tokens through a self-hosted model. The framing was that verification, not generation, is the bottleneck: 88% of Solidity developers reportedly use AI tools monthly, while 45% distrust their outputs.
+    </p>
+    <p>
+      A separate referendum, 1956, proposed a ComputeFlux Polkadot AI Adoption and dotUSD Utility Pilot, but it showed very low support early in the month and remained far from broad approval.
+    </p>
+
+    <h3>Developer Activity Metrics</h3>
+    <p>
+      Developer activity remained high throughout the month. Chainspect reported just over 2,000 commits to Polkadot repositories over one monthly period, later rising to 2,939 commits over the past month, roughly 98 commits per day and a 90-day high. This reinforced the picture of sustained engineering throughput despite strategic shifts toward applications.
+    </p>
+
+    <h3>Fees and Network Efficiency</h3>
+    <p>
+      Polkadot’s average transaction fee reportedly fell to a record low of $0.00669 on November 23, implying that $1 could cover roughly 149 transactions. This strengthened the user-facing application narrative by highlighting low-cost interaction capacity.
+    </p>
+  </section>
+
+  <section>
+    <h2>Security, Risk, and Operational Lessons</h2>
+
+    <h3>Asset Hub XCM Incident</h3>
+    <p>
+      The Asset Hub XCM issue was the month’s most significant operational incident. While no user funds were lost, the estimated $1.381M Treasury loss and pricing distortion around DOT/dotUSD showed how cross-chain accounting and asset issuance bugs can create financial impact even without direct user balance loss.
+    </p>
+
+    <h3>XCM Deprecation Risk</h3>
+    <p>
+      XCM v3 removal created migration risk for chains and applications that had not moved to v4 or v5. The trapped-asset discussion, involving about 937 DOT potentially becoming unreachable and 238 DOT recoverable through migration, emphasized the importance of deprecation coordination and asset-recovery planning.
+    </p>
+
+    <h3>Wallet Supply-Chain Risk</h3>
+    <p>
+      The Fearless Wallet review highlighted the importance of extension review, reproducible builds, audit trails, and user migration messaging. The incident was particularly notable because the reviewed versions may still contain switchable malicious code.
+    </p>
+
+    <h3>Phishing and Ecosystem Maintenance</h3>
+    <p>
+      Late in the month, forum participants asked for maintenance of <code>polkadot-js/phishing</code>, citing open pull requests and issues for false positives and malicious domains awaiting updates to the curated protection list.
+    </p>
+  </section>
+
+  <section>
+    <h2>OpenGov Activity Pattern</h2>
+    <p>
+      OpenGov activity was steady but not always high-volume. Many daily digests reported no new referendum in the prior 24 hours, while attention concentrated around a few major items:
+    </p>
+    <ul>
+      <li><strong>Referendum 1954:</strong> DOTDAO Strategy Mandate, strongly approved and strategically important.</li>
+      <li><strong>Referendum 1955:</strong> Whitelisted Caller item that was later superseded and lost support.</li>
+      <li><strong>Referendum 1956:</strong> ComputeFlux AI/dotUSD pilot, low support.</li>
+      <li><strong>Referendum 1971:</strong> Padel-Jam event funding, low support.</li>
+      <li><strong>Referendum 1963:</strong> Decidimos/Potosí payout rail, repeatedly flagged for NAY and at 0.00% Aye near month-end.</li>
+      <li><strong>Referendum 1972:</strong> validator-set reduction from 400 to 320, nearing approval.</li>
+    </ul>
+    <p>
+      The month suggests a selective governance mood: high support for strategic direction and protocol/security-relevant changes, but strong skepticism toward some event funding and large treasury payout-rail requests.
+    </p>
+  </section>
+
+  <section>
+    <h2>Key Takeaways</h2>
+    <ul>
+      <li><strong>Polkadot’s strategic center shifted toward applications, privacy, and stable assets.</strong> The DOTDAO mandate became the defining governance outcome of the month.</li>
+      <li><strong>Technical execution remained intense.</strong> Multiple SDK releases, JAM work, transaction expiry, XCM migration planning, and Polkadot Hub contract improvements showed sustained protocol development.</li>
+      <li><strong>XCM remains powerful but operationally sensitive.</strong> The Asset Hub incident and trapped-asset discussions highlighted the need for careful migration, monitoring, and accounting safeguards.</li>
+      <li><strong>Staking access broadened materially.</strong> Revolut, 21Shares, BNY, Coinbase, Figment, and ETF-related updates point to growing institutional and retail access to DOT staking.</li>
+      <li><strong>Developer experience improved across the stack.</strong> Polkadot Hub EVM compatibility, Chopsticks local state testing, Product SDK, smoldot, and Devnet demos all reduced friction for builders.</li>
+      <li><strong>Governance became more discerning.</strong> High-conviction strategic proposals passed, while several funding or utility pilots received weak support.</li>
+      <li><strong>Security and trust remained recurring concerns.</strong> Wallet supply-chain risk, phishing-list maintenance, and signed transaction expiry all underscored the importance of safer user and developer workflows.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Outlook</h2>
+    <p>
+      The next phase for Polkadot will likely focus on implementing the DOTDAO strategy, advancing dotUSD and dotStables, completing validator-set changes, coordinating XCM version migrations, and translating Polkadot Hub’s improved developer tooling into real applications. The month closed with momentum around mobile wallets, staking access, local testing, JAM research, and privacy positioning, but also with governance scrutiny around treasury spending and unresolved operational risks around migrations and ecosystem maintenance.
+    </p>
+  </section>
+</body>
+</html>

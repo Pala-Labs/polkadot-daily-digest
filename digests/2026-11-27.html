@@ -2,21 +2,14 @@
 <h1 id="summary">Summary</h1>
 <p>polkadot-stable2611 moves Polkadot SDK to the next stable line with 87 Rust SemVer breaking changes and breaking changes in referenda, collective, and child-bounty pallets. It also adds pallet-revive EIP-7702 support and coretime broker updates.</p>
 <h1 id="report">Report</h1>
-<h2 id="governance">Governance</h2>
-<ul>
-<li><strong>polkadot-stable2611</strong> includes breaking changes in <code>pallet-referenda</code>, <code>pallet-collective</code>, and <code>pallet-child-bounties</code>, affecting referendum submission deposits, collective proposal hashes, and child-bounty storage. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
-</ul>
 <h2 id="technical">Technical</h2>
 <ul>
-<li><strong>polkadot-stable2611</strong> moves Polkadot SDK from <code>polkadot-stable2609</code> to <code>polkadot-stable2611</code>; once published it will be tagged <code>polkadot-v1.26.0</code>, with node version <code>v1.26.0</code> and 87 Rust SemVer breaking changes. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
-<li>The release includes Westend runtime artifacts for Westend, Westend Assethub, Westend Bridgehub, Westend Collectives, Westend Coretime, Westend Glutton, and Westend People, built with srtool <code>v0.18.4</code> and <code>rustc 1.93.0</code>. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
-<li>Contract and RPC changes include <code>pallet-revive</code> EIP-7702 support, PolkaVM <code>0.38</code>, fixed ETH RPC log filtering, and a historical block-sync rate-limit option for <code>eth-rpc</code>. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
-<li>Coretime changes make <code>pallet-broker</code> reject duplicate auto-renewal for a core and transfer on-demand coretime revenue locally to the broker pallet. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
-<li>Node and network changes include the statement-store DHT path, <code>--statement-dht</code> rename, <code>litep2p</code> <code>0.16.0</code>, unsafe marking for <code>state_getKeys</code> and <code>childstate_getKeys</code>, and light-client request parallelization. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
+<li><strong>polkadot-stable2611</strong> (<code>polkadot-v1.26.0</code>) brings 87 Rust SemVer breaking changes, incl. <code>pallet-referenda</code>, <code>pallet-collective</code>, and <code>pallet-child-bounties</code>, plus <code>pallet-revive</code> EIP-7702 support, <code>pallet-broker</code> coretime fixes, and <code>litep2p</code> <code>0.16.0</code>. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/459342320">Polkadot GitHub Release - paritytech</a>)</li>
 </ul>
 <h2 id="ecosystem">Ecosystem</h2>
 <ul>
 <li>Forum participants asked for maintenance of <code>polkadot-js/phishing</code>, citing open PRs and issues for false positives and malicious domains awaiting updates to the curated protection list. (via <a href="https://forum.polkadot.network/t/polkadot-js-phishing-maintenance/19668">Polkadot Forum Article - alecdwm</a>)</li>
+<li>Tangem’s Polkadot support was showcased at dotAssemble, covering its seedless hardware wallet setup, 6M+ wallets sold, and hardware security patents (via <a href="https://x.com/dotAssemble/status/2126017294715482441">dotAssemble</a>).</li>
 </ul>
 <h2 id="opengovupdates">OpenGov Updates</h2>
 <h3 id="newreferendumlast24h">New Referendum (Last 24H)</h3>

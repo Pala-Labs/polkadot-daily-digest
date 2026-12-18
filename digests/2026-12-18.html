@@ -2,25 +2,16 @@
 <h1 id="summary">Summary</h1>
 <p>polkadot-stable2612 was published as a testing-only pre-release toward polkadot-v1.27.0, bundling 47 Rust SemVer breaking changes and runtime updates including conviction-voting zero-balance delegation rejection and XCM trapped assets moving to a dedicated trap account.</p>
 <h1 id="report">Report</h1>
-<h2 id="governance">Governance</h2>
-<ul>
-<li><strong>pallet-conviction-voting</strong> now removes empty VotingFor/ClassLocksFor entries and rejects zero-balance delegations with ZeroBalance, a breaking change for OpenGov voting logic. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>pallet-child-bounties</strong> fixes bounty edge cases: RejectOrigin can close child bounties after parent deactivation, and propose_curator no longer accumulates stale curator fees. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>pallet-core-fellowship</strong> now charges import<em>member its own benchmarked weight of 2 reads / 1 write instead of set</em>partial_params, tightening Fellowship runtime accounting. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-</ul>
 <h2 id="technical">Technical</h2>
 <ul>
-<li><strong>polkadot-stable2612</strong> was published as a testing-only pre-release; once final it will be tagged polkadot-v1.27.0, with node version v1.27.0 and 47 Rust SemVer breaking changes. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>pallet-xcm</strong> now holds trapped assets in a dedicated trap account, making the sum of balances match total issuance and requiring runtimes to configure and fund the trap account. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>pallet-revive</strong> gets breaking contract-account and gas/accounting changes, including EIP-2929-style cold/hot pricing, System.burn, ordered migrations, ED paid by the origin, and benchmarked modexp/PVM memory charges. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>Parachain protocol</strong> changes add relayed para requests, unpaid_transact for limited unpaid native Transact messages, and speculative-messaging inclusion checks that drop candidates whose Requires are missing. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>Node operators</strong> get state-sync chunks written directly to the database with restart resume, WebRTC enabled by default for validators/collators, optional PVF logging, and limits on statement<em>unstable</em>subscribe subscriptions. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
-<li><strong>JAM</strong> tooling adds cumulus-aura-authorizer-utils with shared AURA authorization types, collator membership proofs, the canonical work-package signing hash, and token verification; signing is not included. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
+<li><strong>polkadot-stable2612</strong> was published as a testing-only pre-release toward polkadot-v1.27.0, with 47 Rust SemVer breaking changes across conviction-voting, pallet-xcm, pallet-revive and the Bulletin pallets. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
+<li>Polkadot People was cited as processing 2.6M transactions over 30 days, highlighting specialized Polkadot-based execution environments for focused use cases (via <a href="https://x.com/Mahirazmol1/status/2133570415414894732">Mahirazmol1</a>).</li>
 </ul>
 <h2 id="ecosystem">Ecosystem</h2>
 <ul>
-<li><strong>Bulletin</strong> chain pallets and the Bulletin Westend runtime moved from paritytech/polkadot-bulletin-chain into paritytech/polkadot-sdk, while Bulletin Westend moves from para 2487 to system parachain 1010. (via <a href="https://api.github.com/repos/paritytech/polkadot-sdk/releases/486287910">Polkadot GitHub Release - paritytech</a>)</li>
+<li>Chainflip completed a network upgrade and said its next step is reconnecting to Solana, Arbitrum, Tron, BNB Chain, and Polkadot, followed by Ethereum and Bitcoin (via <a href="https://x.com/Chainflip/status/2133590087967682599">Chainflip</a>).</li>
 <li><strong>Polkadot</strong> said one week after its Android launch it had published several app updates, including chat-list search by pull-down and photo sharing for chats and payments. (via <a href="https://x.com/Polkadot/status/2133551041748828610">X Posts - Polkadot</a>)</li>
+<li>The REX-Osprey Polkadot + Staking ETF registration was reported as set to become effective on Dec. 18, 2026, offering DOT and staking exposure; a trading launch date has not yet been confirmed (via <a href="https://x.com/cointalkmarket/status/2133483784628527211">cointalkmarket</a>, <a href="https://x.com/CryptoNexusAl/status/2133498592115806251">CryptoNexusAl</a>).</li>
 </ul>
 <h2 id="opengovupdates">OpenGov Updates</h2>
 <h3 id="newreferendumlast24h">New Referendum (Last 24H)</h3>

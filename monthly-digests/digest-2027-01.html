@@ -1,0 +1,274 @@
+<!doctype html> 
+<h1>Polkadot December Wrap </h1>
+<hr>
+
+<section>
+  <h2>Executive Summary</h2>
+  <p>
+    December was an active month for Polkadot across product launches, runtime upgrades, post-quantum planning, governance debate, and cross-chain infrastructure. The strongest themes were the public rollout and technical positioning of the <strong>Polkadot app</strong>, a growing emphasis on <strong>post-quantum security and JAM readiness</strong>, and continued movement toward <strong>Asset Hub-centered infrastructure</strong>.
+  </p>
+  <p>
+    Governance activity was steady but uneven: several referenda approached decisions, some with strong support and others with little or no backing. Community discussions also surfaced recurring concerns around accountability, treasury-funded delivery, forum moderation, security disclosures, and operational transparency.
+  </p>
+</section>
+
+<section>
+  <h2>Key Monthly Themes</h2>
+
+  <h3>Polkadot App Moves from Concept to Public Product</h3>
+  <p>
+    The Polkadot app was one of the month’s dominant topics. It launched on Android via Google Play, with iOS reported as under Apple review and GrapheneOS in testing. Polkadot positioned the app as a private messaging and payments product, emphasizing:
+  </p>
+  <ul>
+    <li><strong>Private-by-default messaging and calls</strong>, with user data kept on-device rather than held by Polkadot or third-party providers.</li>
+    <li><strong>Payments and fee-free app transactions</strong>, reinforcing the app’s role as a consumer-facing entry point.</li>
+    <li><strong>Serverless architecture</strong>, including DotNS name resolution, Bulletin Chain content hashes, sandboxed app access, and host-mediated permissions.</li>
+    <li><strong>Open-source components</strong>, with Parity describing accounts, signing, messaging, storage, and app code as available for others to read, fork, and build on.</li>
+  </ul>
+  <p>
+    The app also triggered governance and accountability debates. Some community members questioned delivery timelines, marketing readiness, treasury-funded communication, and whether app access or forks may face constraints. This made the app both a product milestone and a governance flashpoint.
+  </p>
+
+  <h3>Post-Quantum Security Became a Core Strategic Narrative</h3>
+  <p>
+    Post-quantum readiness appeared repeatedly throughout the month. Parity and Web3 Foundation highlighted work to move Polkadot toward quantum-resistant cryptography, citing account-signature migration, consensus-related paths, benchmarking, wallet UX, and long-term network security.
+  </p>
+  <ul>
+    <li><strong>RFC 165</strong> was referenced for hybrid or hash-based account-signature strategies.</li>
+    <li><strong>RFC 144 / ELVES</strong> was cited in relation to consensus and cryptographic migration paths.</li>
+    <li><strong>Ring VRF</strong> was highlighted as a privacy-preserving primitive for proving membership in a verified group without revealing the exact member.</li>
+    <li>Web3 Foundation hosted discussion around post-quantum security, connecting prior research to Polkadot and JAM.</li>
+  </ul>
+  <p>
+    The key insight is that post-quantum preparation is being framed not as a distant research topic but as part of near- and medium-term protocol planning, especially because Polkadot’s forkless upgrades make cryptographic migration more practical than in many ecosystems.
+  </p>
+
+  <h3>JAM Progress Continued Through Testing, Fuzzing, and Specification Work</h3>
+  <p>
+    JAM remained a major technical focus. Parity reported that JAM implementations are now fuzzed block by block against PolkaJam, with an additional check from a Lean 4 model of the Gray Paper. JavaJAM also reported that its JAM Prize M1 “Importer” had been awarded, with implementation compatible with Gray Paper 0.8.1.
+  </p>
+  <p>
+    Later in the month, Fellowship discussion described PolkaJam running on a small testnet, with work focused mainly on stabilization and security fixes. A late-2027 launch target was described as comfortable in the context of broader cryptography changes.
+  </p>
+
+  <h3>Runtime and SDK Upgrade Work Accelerated</h3>
+  <p>
+    December included several runtime and SDK-related updates:
+  </p>
+  <ul>
+    <li><strong>Runtime v2.7.0</strong> entered voting early in the month, adding referendum deposit slashing for rejected or timed-out referenda and updates related to Revive, balance-change callbacks, and EIP gas support.</li>
+    <li><strong>Polkadot 2.7.1</strong> appeared as a whitelisted caller referendum with unanimous support at the time reported.</li>
+    <li><strong>Runtime 2.7.2</strong> was merged in connection with Asset Hub kill-switch logic.</li>
+    <li><strong>Runtime v2.8.0</strong> entered voting late in the month, adding infrastructure for disabled Metanode v0.1 logic and Collectives-chain kill-switch/proxy tracks.</li>
+    <li><strong>polkadot-stable2606-6</strong> was released as a stable2606 patch, later tagged toward polkadot-v1.24.6.</li>
+    <li><strong>polkadot-stable2612</strong> was published as a testing-only pre-release toward polkadot-v1.27.0, eventually listing 48 Rust SemVer breaking changes across major SDK components.</li>
+  </ul>
+  <p>
+    The month’s release cadence suggests a continued push to modernize core SDK components while preparing infrastructure for newer system designs such as Metanode, Asset Hub safety controls, Revive, and updated XCM behavior.
+  </p>
+</section>
+
+<section>
+  <h2>Governance and OpenGov Highlights</h2>
+
+  <h3>Major Referenda and Proposals</h3>
+  <ul>
+    <li>
+      <strong>Para 2040 asset-return pre-proposal:</strong> A proposed Asset Hub referendum would return assets from a stopped parachain’s sovereign account to Polkadex holders. Snapshot data listed holdings including USDT, DOT, DED, and PINK.
+    </li>
+    <li>
+      <strong>Hyperlane on Polkadot Hub:</strong> A pre-proposal requested about <strong>US$69,000</strong> to put DOT routes from Polkadot Hub to Solana, TRON, and HyperEVM into production, using governance-owned contracts, validators, caps, pause controls, and milestone payments.
+    </li>
+    <li>
+      <strong>Hyperlane on Kusama Hub:</strong> A revised Kusama proposal sought <strong>US$58,000</strong> for community-controlled KSM routes to Ethereum, BNB Chain, and Solana, split into two milestones with no upfront payment.
+    </li>
+    <li>
+      <strong>Kabocha updates:</strong> Kabocha holders’ referendum 13 took effect, upgrading Kusama parachain 2113 to runtime spec 100, while proposals 8 and 9 would open an Asset Hub channel and register KAB there.
+    </li>
+    <li>
+      <strong>Referendum 1970:</strong> A roughly <strong>$25,000 USDt</strong> request approached decision with <strong>0.00% Aye</strong> across multiple daily reports, highlighting a proposal with little visible support.
+    </li>
+    <li>
+      <strong>Referendum 1982:</strong> A <strong>$1,999–$2,000 USDC</strong> tip for “turboflakes” approached decision with <strong>100% Aye</strong>.
+    </li>
+    <li>
+      <strong>Referendum 1975:</strong> A whitelisted caller proposal for <strong>XCM Clean Up – Protocol Liquidity</strong> approached decision with roughly <strong>96.65% Aye</strong>.
+    </li>
+  </ul>
+
+  <h3>Governance Health and Accountability</h3>
+  <p>
+    Several forum posts focused less on specific referenda and more on governance process quality. A forum analysis of 20,660 public posts distilled lessons from four years of discussion, noting that unanswered new threads rose from 16% in 2022 to 36% in 2026 and that core engineer posts fell sharply from 2023 to 2026.
+  </p>
+  <p>
+    Other accountability concerns included:
+  </p>
+  <ul>
+    <li>Questions around the delayed Polkadot app, treasury funding, and communication from funded parties.</li>
+    <li>A claim that criticism of Web3 Foundation led to a forum account restriction, raising concerns about moderation norms.</li>
+    <li>Fellowship discussion around sponsor-backed accountability for salaried members, including task assignment, guidance, and rank defense.</li>
+    <li>Debate around Kusama election behavior, including placeholder election scores that raised the next solution deposit to about 103 KSM.</li>
+  </ul>
+  <p>
+    The broader governance trend was a demand for clearer delivery tracking, better reporting, stronger post-mortems, and more predictable accountability mechanisms.
+  </p>
+</section>
+
+<section>
+  <h2>Technical Infrastructure and Developer Tooling</h2>
+
+  <h3>Asset Hub Becomes More Central</h3>
+  <p>
+    Asset Hub appeared repeatedly as a central execution and coordination layer. Topics included asset-return workflows, Hyperlane routes, kill-switch design, Polkadot Hub smart contracts, debug tracing, and future validator collation via Metanode.
+  </p>
+  <p>
+    The <strong>Asset Hub kill-switch</strong> design was wired in through Fellowship tracks 41–43, allowing selected call groups to be paused without admin keys. This was paired with runtime 2.7.2 and related track, proxy, and SDK changes.
+  </p>
+
+  <h3>Metanode v0.1 Planning</h3>
+  <p>
+    Metanode v0.1 was planned for 4 January 2027. The design moves validators toward collating on Asset Hub, People, and Bulletin while serving light clients. Rollout is expected to start with caps of 20 per chain and to increase validator incentives from 12.1% to 24.7% of issuance.
+  </p>
+
+  <h3>Revive and EVM Compatibility</h3>
+  <p>
+    Revive continued to receive attention through runtime releases and testing. Parity reported that Revive runs around 3,200 Solidity semantic-suite tests against the reference EVM on both backends, with differing results recorded publicly. Polkadot Hub public ETH-RPC endpoints also gained debug trace methods such as transaction, call, and block tracing.
+  </p>
+
+  <h3>XCM and Cross-Chain Payment Patterns</h3>
+  <p>
+    Developers raised questions about XCM v3 fee payment when a destination sovereign account lacks reserve-asset balance, including pre-funding estimates, BuyExecution weight limits, and DryRun checks for errors such as TooExpensive or FailedToTransactAsset. Referendum 1975 also centered on XCM cleanup for protocol liquidity.
+  </p>
+</section>
+
+<section>
+  <h2>Security, Risk, and Incident Themes</h2>
+
+  <h3>Hydration Oracle Incident and Polkadot Hub Scope</h3>
+  <p>
+    Parity stated that Polkadot Hub was not affected by Hydration’s SPY oracle incident because it uses a different EVM compatibility layer. Community discussion nevertheless pressed for clarity around the exploit path, rate limiters, recovery, and the need for a post-mortem.
+  </p>
+
+  <h3>Kusama Shield Pool Warning</h3>
+  <p>
+    A forum warning reported that Kusama Shield pools on Polkadot Asset Hub and Kusama Asset Hub were drained for <strong>27.77 DOT</strong> and <strong>1.507 KSM</strong>, citing unchecked deposit-note values and noting that no fix or audit had been published after Kusama referendum 667.
+  </p>
+
+  <h3>Governance Phishing and Metadata Issues</h3>
+  <p>
+    A phishing page imitating Polkadot governance was reported and later restricted by Cloudflare. Another forum post urged PCF, Web3 Foundation, or Parity to correct Polkadot’s CertiK Skynet profile metadata, which was said to misattribute a Binance-Peg BSC contract, audits, and web security headers.
+  </p>
+
+  <h3>Security Tooling and Defensive Architecture</h3>
+  <p>
+    The month also included positive security-oriented developments: Asset Hub kill-switch infrastructure, Polkadot Hub debug trace support, product-based signing-flow guidance, serverless messaging through Statement Store, and broader post-quantum transition work.
+  </p>
+</section>
+
+<section>
+  <h2>Ecosystem and Product Development</h2>
+
+  <h3>New and Emerging Applications</h3>
+  <ul>
+    <li>
+      <strong>Circle:</strong> A Product SDK app on Paseo seeking testers for anonymous on-chain community hubs, encrypted DMs, moderation tools, paid Circles, broadcasts, pins, and creator monetization.
+    </li>
+    <li>
+      <strong>Web3Git:</strong> Presented as a Polkadot-native git forge, with release 0.2 shipping desktop binaries and connecting to Asset Hub devnet. Fellowship evaluation workflows were proposed as an initial use case.
+    </li>
+    <li>
+      <strong>Mini-game platform concept:</strong> ERAWATCH outlined a Polkadot mini-game platform beginning with a Superchamp prototype to test costs, latency, walletless onboarding, randomness, secret ballots, items, and achievements.
+    </li>
+    <li>
+      <strong>Private chat fork:</strong> A community developer described a GPL-3.0 private-chat-only fork of the Polkadot app and raised questions about sign-up access and runtime pricing.
+    </li>
+    <li>
+      <strong>BLAC Wallet:</strong> Launched on Google Play with Polkadot support included in a multi-chain self-custody mobile wallet.
+    </li>
+  </ul>
+
+  <h3>Payments and Privacy Enhancements</h3>
+  <p>
+    Parity highlighted <strong>Statement Store</strong>, an open-source tool for apps to exchange signed messages without running a server, noting that Polkadot app chat was built on it. Fungibility also added open-source payment code for the Polkadot app, using single-use coin accounts instead of long-lived addresses to make transactions behave more like cash.
+  </p>
+
+  <h3>Community and Events</h3>
+  <p>
+    Polkadot Assemble published its post-event report for an approved proposal, citing 619 registrations, 159 check-ins, talks, academic MoUs, community partners, and unused budget returned to the treasury. Polkadot Academy also participated in an international blockchain and cybersecurity symposium in Porto, presenting Polkadot as a case study for elected validators, governance-triggered upgrades, and proof of personhood.
+  </p>
+</section>
+
+<section>
+  <h2>Network Metrics and Market Signals</h2>
+  <ul>
+    <li>
+      <strong>Low fees:</strong> Chainspect reported Polkadot’s weekly average transaction fee at about <strong>$0.00329</strong>, equivalent to roughly <strong>304 transactions per $1</strong>.
+    </li>
+    <li>
+      <strong>Staking stability:</strong> Reports cited more than <strong>$100M staked on Polkadot every day for 348 consecutive days</strong>, staking participation above 52% of supply, and roughly <strong>$505M</strong> staked in another metric snapshot.
+    </li>
+    <li>
+      <strong>Validator decentralization:</strong> Polkadot’s Nakamoto Coefficient was reported as remaining above 50 for 348 days.
+    </li>
+    <li>
+      <strong>Specialized execution activity:</strong> Polkadot People was cited as processing about <strong>2.6M transactions over 30 days</strong>.
+    </li>
+    <li>
+      <strong>Institutional exposure:</strong> The REX-Osprey Polkadot + Staking ETF registration was reported as becoming effective on 18 December 2026, offering DOT and staking exposure, though a trading launch date was not confirmed.
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Cross-Chain and Interoperability Developments</h2>
+  <p>
+    Cross-chain infrastructure remained a major thread. Hyperlane proposals targeted DOT and KSM routes to major ecosystems, Chainflip completed a network upgrade with reconnection plans for Solana, Arbitrum, Tron, BNB Chain, Polkadot, Ethereum, and Bitcoin, and Snowbridge/JAM discussion explored messaging commitments, elastic scaling, post-quantum BEEFY, and light-client constraints for Ethereum support.
+  </p>
+  <p>
+    The key trend is that interoperability work is shifting from broad ambition toward operational concerns: validator requirements, governance-owned contracts, route caps, pause controls, funding milestones, XCM cleanup, protocol liquidity, and bridge/light-client design tradeoffs.
+  </p>
+</section>
+
+<section>
+  <h2>Year-End Recaps and Strategic Direction</h2>
+  <p>
+    The month closed with year-end retrospectives from Parity and the Polkadot Technical Fellowship. Parity recapped 2026 milestones including Polkadot Hub smart contracts going live in January, JAM’s spec reaching v0.8.1, the Polkadot app launch, and rapid app-building at Web3 Summit. The Fellowship recap summarized membership, runtimes, RFCs, referenda, gatherings, 2026 focus-area progress, and development areas for 2027.
+  </p>
+  <p>
+    The year-end narrative positions Polkadot as moving into 2027 with three major priorities: consumer-facing app adoption, deeper Asset Hub and Polkadot Hub execution capabilities, and long-range protocol evolution through JAM and post-quantum security.
+  </p>
+</section>
+
+<section>
+  <h2>Overall Insights</h2>
+  <ul>
+    <li>
+      <strong>Polkadot is increasingly product-facing.</strong> The Polkadot app, Circle, Statement Store, Fungibility payments, and mini-game concepts show a push beyond infrastructure into end-user applications.
+    </li>
+    <li>
+      <strong>Asset Hub is becoming the operational center of gravity.</strong> Governance, contracts, cross-chain routes, validator collation, safety controls, and asset management all converged around Asset Hub.
+    </li>
+    <li>
+      <strong>Security maturity is improving, but incident transparency remains a concern.</strong> Kill switches, tracing, post-quantum planning, and testing are positives, while Shield pool concerns, phishing, and post-mortem demands show unresolved trust gaps.
+    </li>
+    <li>
+      <strong>Governance participation is active but uneven.</strong> Some proposals attracted overwhelming support, while others had no visible backing. Community scrutiny of treasury spending and accountability intensified.
+    </li>
+    <li>
+      <strong>JAM and post-quantum work are shaping the long-term roadmap.</strong> The technical conversation increasingly connects cryptographic resilience, formal verification, fuzzing, and future scaling architecture.
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Watchlist for the Next Month</h2>
+  <ul>
+    <li>Outcome of Referendum 1975 on XCM Clean Up – Protocol Liquidity.</li>
+    <li>Progress on runtime v2.8.0 enactment and related Metanode / Collectives-chain infrastructure.</li>
+    <li>iOS review status and adoption metrics for the Polkadot app.</li>
+    <li>Follow-up on Kusama Shield pool warnings and any published fix or audit.</li>
+    <li>Further Hyperlane proposal movement on Polkadot Hub and Kusama Hub.</li>
+    <li>Continued post-quantum roadmap updates, especially around account migration, wallets, and consensus paths.</li>
+    <li>Developer feedback on XCM v3 fee handling, Revive compatibility, and Polkadot Hub debug tooling.</li>
+  </ul>
+</section>
